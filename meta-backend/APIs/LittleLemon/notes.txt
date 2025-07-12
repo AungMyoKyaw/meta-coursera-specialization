@@ -1,0 +1,11 @@
+# Notes
+
+## Super Admin
+
+- Username: superadmin
+- Password: superadmin
+
+## User
+
+- Username: user1
+- Password: <DEMO_USER_PASSWORD>
